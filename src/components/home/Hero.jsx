@@ -1,7 +1,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import dp from "../assets/Hero.jpeg";
-import bgImage from "../assets/bg.jpg";
+import dp from "../../assets/Hero.jpeg";
+import bgImage from "../../assets/bg.jpg";
 
 export default function Hero() {
   const navigate = useNavigate();

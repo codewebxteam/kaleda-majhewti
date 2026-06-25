@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import logo from "../assets/logo.jpeg";
-import digitalIndiaLogo from "../assets/digitalindia.png";
+import logo from "../../assets/logo.jpeg";
+import digitalIndiaLogo from "../../assets/digitalindia.png";
 export default function Header() {
   const navigate = useNavigate();
   const location = useLocation();

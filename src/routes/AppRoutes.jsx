@@ -1,21 +1,21 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
-import Hero from '../components/Hero';
-import Stats from '../components/Stats';
-import QuickLinks from '../components/QuickLinks';
-import CertificateForm from '../components/CertificateForm';
-import PanchayatProfile from '../components/PanchayatProfile';
-import DevelopmentWorks from '../components/DevelopmentWorks';
-import OnlineTenders from '../components/OnlineTenders';
-import FinanceTransparency from '../components/FinanceTransparency';
-import Complaints from '../components/Complaints';
-import DigitalRecords from '../components/DigitalRecords';
-import YouthCommunity from '../components/YouthCommunity';
-import PanchayatMeetings from '../components/PanchayatMeetings';
-import NoticeBoard from '../components/NoticeBoard';
-import LoginSignup from '../components/LoginSignup';
-import AdminDashboard from '../components/Admin/AdminDashboard';
-import AdminLogin from '../components/Admin/AdminLogin';
+import Hero from '../components/home/Hero';
+import Stats from '../components/home/Stats';
+import QuickLinks from '../components/home/QuickLinks';
+import CertificateForm from '../pages/citizen/CertificateForm';
+import PanchayatProfile from '../pages/public/PanchayatProfile';
+import DevelopmentWorks from '../pages/public/DevelopmentWorks';
+import OnlineTenders from '../pages/public/OnlineTenders';
+import FinanceTransparency from '../pages/public/FinanceTransparency';
+import Complaints from '../pages/citizen/Complaints';
+import DigitalRecords from '../pages/public/DigitalRecords';
+import YouthCommunity from '../pages/public/YouthCommunity';
+import PanchayatMeetings from '../pages/public/PanchayatMeetings';
+import NoticeBoard from '../components/home/NoticeBoard';
+import LoginSignup from '../pages/citizen/LoginSignup';
+import AdminDashboard from '../pages/Admin/AdminDashboard';
+import AdminLogin from '../pages/Admin/AdminLogin';
 function HomeLayout() {
   return (
     <>
