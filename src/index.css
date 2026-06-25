@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-panchayat-dark: #0B4228;
+  --color-panchayat-light: #135836;
+  --color-panchayat-accent: #EAB308;
+  --color-panchayat-bg: #F8FAFC;
+}
+
+body {
+  background-color: var(--color-panchayat-bg);
+  color: #1f2937;
+  font-family: system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar for Luxury Nav Row */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.select-none {
+  user-select: none; /* इससे टेक्स्ट पर क्लिक करने पर टाइपिंग कर्सर नहीं आएगा */
+}
