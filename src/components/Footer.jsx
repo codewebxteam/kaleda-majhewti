@@ -48,10 +48,10 @@ export default function Footer() {
           <div className="flex items-center gap-3 justify-center md:justify-start">
             <div className="w-10 h-10 bg-white text-panchayat-dark rounded-lg flex items-center justify-center font-black text-sm shadow-md">
               <img 
-                      src={logo}
-                      alt="Logo" 
-                      className="w-full h-full object-cover rounded-lg" 
-                    />
+                src={logo}
+                alt="Logo" 
+                className="w-full h-full object-cover rounded-lg" 
+              />
             </div>
             <h3 className="text-sm font-black tracking-wide text-amber-400">ग्राम पंचायत कलेड़ा मझेवटी</h3>
           </div>
@@ -96,7 +96,7 @@ export default function Footer() {
             <p className="text-[11px] font-bold text-gray-200 mt-1">📞 01902-123456 (कार्यकाल समय: 10AM - 5PM)</p>
           </div>
           
-          {/* Luxury Social Icons (As shown in bottom right of image) */}
+          {/* Luxury Social Icons */}
           <div className="flex justify-center md:justify-start gap-2.5 pt-1">
             <button className="w-7 h-7 rounded-full bg-white/5 hover:bg-blue-600 transition flex items-center justify-center text-xs cursor-pointer shadow-2xs">🔵</button>
             <button className="w-7 h-7 rounded-full bg-white/5 hover:bg-green-600 transition flex items-center justify-center text-xs cursor-pointer shadow-2xs">🟢</button>
@@ -107,13 +107,32 @@ export default function Footer() {
 
       </div>
 
-      {/* 3. Bottom Strip: कॉपीराइट और डेवलपर विवरण */}
-      <div className="px-4 md:px-12 py-4 bg-black/25 flex flex-col sm:flex-row justify-between items-center text-[11px] text-gray-400 gap-3 border-t border-white/5">
-        <p className="text-center sm:text-left">© 2026 ग्राम पंचायत कलेड़ा मझेवटी। सभी अधिकार सुरक्षित एवं डिजिटल रक्षित हैं।</p>
-        <div className="flex items-center gap-1.5 font-semibold text-gray-300">
-          <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-ping"></span>
-          <p>Designed & Developed for <span className="text-amber-400 font-bold">Digital Panchayat India Initiative</span></p>
+      {/* 3. Bottom Strip: कॉपीराइट, डेवलपर विवरण और एडमिन लॉगिन */}
+      <div className="px-4 md:px-12 py-4 bg-black/25 flex flex-col md:flex-row justify-between items-center text-[11px] text-gray-400 gap-4 border-t border-white/5">
+        
+        <p className="text-center md:text-left">
+          © 2026 ग्राम पंचायत कलेड़ा मझेवटी। सभी अधिकार सुरक्षित एवं डिजिटल रक्षित हैं।
+        </p>
+        
+        <div className="flex items-center gap-4 font-semibold text-gray-300 flex-wrap justify-center">
+          <div className="flex items-center gap-1.5">
+            <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-ping"></span>
+            <p>Designed for <span className="text-amber-400 font-bold">Digital Panchayat India</span></p>
+          </div>
+
+          {/* Admin Divider */}
+          <div className="h-4 w-px bg-white/20 hidden sm:block"></div>
+          
+          {/* Luxury Admin Access Button */}
+          <button 
+            onClick={() => { navigate('/admin-login'); window.scrollTo(0,0); }}
+            className="flex items-center gap-1.5 text-gray-400 hover:text-amber-400 transition cursor-pointer group"
+          >
+            <span className="text-xs group-hover:scale-110 transition">🔒</span> 
+            <span className="uppercase tracking-widest font-black text-[9px]">Admin Portal</span>
+          </button>
         </div>
+
       </div>
 
     </footer>

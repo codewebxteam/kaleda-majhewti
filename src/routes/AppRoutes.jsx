@@ -15,6 +15,7 @@ import PanchayatMeetings from '../components/PanchayatMeetings';
 import NoticeBoard from '../components/NoticeBoard';
 import LoginSignup from '../components/LoginSignup';
 import AdminDashboard from '../components/Admin/AdminDashboard';
+import AdminLogin from '../components/Admin/AdminLogin';
 function HomeLayout() {
   return (
     <>
@@ -41,6 +42,7 @@ export default function AppRoutes() {
 <Route path="/meetings" element={<PanchayatMeetings />} />
 <Route path="/login" element={<LoginSignup />} />
 <Route path="/admin" element={<AdminDashboard />} />
+<Route path="/admin-login" element={<AdminLogin />} />
     </Routes>
   );
 }
