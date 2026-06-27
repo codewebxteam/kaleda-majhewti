@@ -1,3 +1,4 @@
+import { FileText, MapPin, Calendar } from 'lucide-react';
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 
@@ -26,7 +27,7 @@ export default function QuickLinks() {
       {/* Block 1: नागरिक सेवाएं */}
       <div className="bg-white p-5 rounded-2xl shadow-xs border border-gray-100/80">
         <div className="mb-4 border-b border-slate-100 pb-3">
-          <h3 className="text-xs font-black text-panchayat-dark tracking-wider uppercase flex items-center gap-2">
+          <h3 className="text-xs font-black text-[#012b07] tracking-wider uppercase flex items-center gap-2">
             ✨ डिजिटल नागरिक काउंटर
           </h3>
         </div>
@@ -37,7 +38,7 @@ export default function QuickLinks() {
               onClick={() => handleServiceClick(ser)}
               className="p-3 border border-gray-100 rounded-xl flex items-center gap-3 hover:bg-emerald-50/40 hover:border-emerald-200 text-gray-700 font-bold transition cursor-pointer shadow-2xs hover:-translate-y-0.5 duration-200"
             >
-              <span className="text-emerald-700 text-xs">📄</span>
+              <span className="text-[#012b07] text-xs"><FileText size={18} /></span>
               <span className="text-xs tracking-tight">{ser}</span>
             </div>
           ))}
@@ -47,8 +48,8 @@ export default function QuickLinks() {
       {/* Block 2: लाइव विकास कार्य स्थिति */}
       <div className="bg-white p-5 rounded-2xl shadow-xs border border-gray-100/80">
         <div className="flex justify-between items-center mb-4 border-b border-slate-100 pb-3">
-          <h3 className="text-xs font-black text-panchayat-dark tracking-wider uppercase">🚧 विकास कार्य स्थिति</h3>
-          <span className="bg-emerald-100 text-emerald-900 text-[9px] font-extrabold px-2 py-0.5 rounded-sm">लाइव</span>
+          <h3 className="text-xs font-black text-[#012b07] tracking-wider uppercase">🚧 विकास कार्य स्थिति</h3>
+          <span className="bg-emerald-100 text-[#011503] text-[9px] font-extrabold px-2 py-0.5 rounded-sm">लाइव</span>
         </div>
         <div className="space-y-4">
           <div className="w-full h-36 bg-gray-100 rounded-xl overflow-hidden shadow-inner">
@@ -56,9 +57,9 @@ export default function QuickLinks() {
           </div>
           <div>
             <h4 className="font-extrabold text-xs text-gray-900">गांव में मुख्य सीमेंट मार्ग निर्माण</h4>
-            <p className="text-[10px] text-gray-400 font-bold mt-0.5">📍 स्थान: वार्ड नं. 2, कलेड़ा मझेवटी</p>
+            <p className="text-[10px] text-gray-400 font-bold mt-0.5"><MapPin size={18} className="inline-block mr-1" /> स्थान: वार्ड नं. 2, कलेड़ा मझेवटी</p>
             <div className="w-full bg-slate-100 h-1.5 rounded-full mt-3 overflow-hidden">
-              <div className="bg-emerald-700 h-full w-[65%] rounded-full" />
+              <div className="bg-[#012b07] h-full w-[65%] rounded-full" />
             </div>
           </div>
         </div>
@@ -67,12 +68,12 @@ export default function QuickLinks() {
       {/* Block 3: ग्राम सभा बैठकें */}
       <div className="bg-white p-5 rounded-2xl shadow-xs border border-gray-100/80">
         <div className="mb-4 border-b border-slate-100 pb-3">
-          <h3 className="text-xs font-black text-panchayat-dark tracking-wider uppercase">📅 आगामी बैठकें</h3>
+          <h3 className="text-xs font-black text-[#012b07] tracking-wider uppercase"><Calendar size={18} className="inline-block mr-1" /> आगामी बैठकें</h3>
         </div>
         <div className="space-y-2.5">
           {meetings.map((meet, i) => (
             <div key={i} className="flex items-center space-x-3.5 p-2 rounded-xl border border-gray-100/60 bg-slate-50/30">
-              <div className="bg-panchayat-dark text-white text-center rounded-lg py-1.5 px-2 min-w-[50px] shadow-xs shrink-0">
+              <div className="bg-[#012b07] text-white text-center rounded-lg py-1.5 px-2 min-w-[50px] shadow-xs shrink-0">
                 <p className="text-xs font-black leading-none">{meet.date}</p>
                 <p className="text-[8px] font-bold mt-1 text-amber-300 uppercase">{meet.month}</p>
               </div>

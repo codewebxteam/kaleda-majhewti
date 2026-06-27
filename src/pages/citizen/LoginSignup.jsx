@@ -1,3 +1,4 @@
+import { User, ClipboardList } from 'lucide-react';
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
@@ -56,7 +57,7 @@ export default function LoginSignup() {
       <div className="bg-white rounded-3xl shadow-2xl border border-gray-150 overflow-hidden">
         
         {/* Luxury Header Banner */}
-        <div className="bg-panchayat-dark text-white p-6 text-center relative border-b-4 border-amber-500">
+        <div className="bg-[#012b07] text-white p-6 text-center relative border-b-4 border-amber-500">
           <div className="absolute top-3 left-4">
             <button 
               onClick={() => navigate('/')} 
@@ -73,14 +74,12 @@ export default function LoginSignup() {
             <button
               onClick={() => setIsLogin(true)}
               className={`flex-1 py-2 rounded-lg transition cursor-pointer ${isLogin ? 'bg-gradient-to-r from-amber-400 to-yellow-400 text-slate-950 shadow-md font-black' : 'text-gray-300 hover:text-white'}`}
-            >
-              👤 लॉगिन करें
+            ><User size={18} className="inline-block mr-1" /> लॉगिन करें
             </button>
             <button
               onClick={() => setIsLogin(false)}
               className={`flex-1 py-2 rounded-lg transition cursor-pointer ${!isLogin ? 'bg-gradient-to-r from-amber-400 to-yellow-400 text-slate-950 shadow-md font-black' : 'text-gray-300 hover:text-white'}`}
-            >
-              📝 नया पंजीकरण
+            ><ClipboardList size={18} className="inline-block mr-1" /> नया पंजीकरण
             </button>
           </div>
         </div>
@@ -98,7 +97,7 @@ export default function LoginSignup() {
                   name="mobileOrEmail" 
                   required 
                   placeholder="अपना विवरण दर्ज करें" 
-                  className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-emerald-700 focus:bg-white transition"
+                  className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-[#012b07] focus:bg-white transition"
                   value={loginData.mobileOrEmail}
                   onChange={handleLoginChange}
                 />
@@ -107,20 +106,20 @@ export default function LoginSignup() {
               <div className="space-y-1">
                 <div className="flex justify-between items-center">
                   <label className="text-[11px] font-bold text-gray-600">पासवर्ड *</label>
-                  <span className="text-[10px] text-emerald-800 font-bold hover:underline cursor-pointer">भूल गए?</span>
+                  <span className="text-[10px] text-[#012b07] font-bold hover:underline cursor-pointer">भूल गए?</span>
                 </div>
                 <input 
                   type="password" 
                   name="password" 
                   required 
                   placeholder="••••••••" 
-                  className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-emerald-700 focus:bg-white transition"
+                  className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-[#012b07] focus:bg-white transition"
                   value={loginData.password}
                   onChange={handleLoginChange}
                 />
               </div>
 
-              <button type="submit" className="w-full bg-emerald-800 hover:bg-emerald-900 text-white font-black text-xs py-3.5 rounded-xl shadow-md transition active:scale-99 cursor-pointer tracking-wider uppercase mt-2">
+              <button type="submit" className="w-full bg-[#012b07] hover:bg-[#011503] text-white font-black text-xs py-3.5 rounded-xl shadow-md transition active:scale-99 cursor-pointer tracking-wider uppercase mt-2">
                 सुरक्षित लॉगिन करें →
               </button>
             </form>
@@ -135,7 +134,7 @@ export default function LoginSignup() {
                   name="fullName" 
                   required 
                   placeholder="सरकारी दस्तावेजों के अनुसार" 
-                  className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-emerald-700 focus:bg-white transition"
+                  className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-[#012b07] focus:bg-white transition"
                   value={signupData.fullName}
                   onChange={handleSignupChange}
                 />
@@ -150,7 +149,7 @@ export default function LoginSignup() {
                     required 
                     maxLength="10"
                     placeholder="98765-XXXXX" 
-                    className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-emerald-700 focus:bg-white transition"
+                    className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-[#012b07] focus:bg-white transition"
                     value={signupData.mobileNumber}
                     onChange={handleSignupChange}
                   />
@@ -159,7 +158,7 @@ export default function LoginSignup() {
                   <label className="text-[11px] font-bold text-gray-600">वार्ड नंबर *</label>
                   <select 
                     name="wardNumber" 
-                    className="w-full text-xs font-bold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-emerald-700 cursor-pointer bg-white"
+                    className="w-full text-xs font-bold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-[#012b07] cursor-pointer bg-white"
                     value={signupData.wardNumber}
                     onChange={handleSignupChange}
                   >
@@ -178,7 +177,7 @@ export default function LoginSignup() {
                   type="email" 
                   name="emailAddress" 
                   placeholder="name@example.com" 
-                  className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-emerald-700 focus:bg-white transition"
+                  className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-[#012b07] focus:bg-white transition"
                   value={signupData.emailAddress}
                   onChange={handleSignupChange}
                 />
@@ -192,7 +191,7 @@ export default function LoginSignup() {
                     name="password" 
                     required 
                     placeholder="••••••••" 
-                    className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-emerald-700 focus:bg-white transition"
+                    className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-[#012b07] focus:bg-white transition"
                     value={signupData.password}
                     onChange={handleSignupChange}
                   />
@@ -204,14 +203,14 @@ export default function LoginSignup() {
                     name="confirmPassword" 
                     required 
                     placeholder="••••••••" 
-                    className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-emerald-700 focus:bg-white transition"
+                    className="w-full text-xs font-semibold px-4 py-2.5 bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:border-[#012b07] focus:bg-white transition"
                     value={signupData.confirmPassword}
                     onChange={handleSignupChange}
                   />
                 </div>
               </div>
 
-              <button type="submit" className="w-full bg-emerald-800 hover:bg-emerald-900 text-white font-black text-xs py-3.5 rounded-xl shadow-md transition active:scale-99 cursor-pointer tracking-wider uppercase mt-2">
+              <button type="submit" className="w-full bg-[#012b07] hover:bg-[#011503] text-white font-black text-xs py-3.5 rounded-xl shadow-md transition active:scale-99 cursor-pointer tracking-wider uppercase mt-2">
                 ✓ डिजिटल पंजीकरण पूर्ण करें
               </button>
             </form>

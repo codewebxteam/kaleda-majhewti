@@ -1,3 +1,4 @@
+import { FileText, Wrench, Megaphone, Phone } from 'lucide-react';
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import dp from "../../assets/Hero.jpeg";
@@ -8,9 +9,9 @@ export default function Hero() {
   const bg = `url(${bgImage})`;
 
   const actionCards = [
-    { title: "नागरिक सेवाएं", desc: "ऑनलाइन आवेदन फॉर्म", icon: "📄", path: "/apply" },
-    { title: "विकास कार्य देखें", desc: "योजनाओं की लाइव ट्रैकिंग", icon: "🏗️", path: "/development" },
-    { title: "सूचना बोर्ड देखें", desc: "ताजा नोटिस एवं घोषणाएं", icon: "📢", path: "/meetings" },
+    { title: "नागरिक सेवाएं", desc: "ऑनलाइन आवेदन फॉर्म", icon: <FileText size={18} />, path: "/apply" },
+    { title: "विकास कार्य देखें", desc: "योजनाओं की लाइव ट्रैकिंग", icon: <Wrench size={18} />, path: "/development" },
+    { title: "सूचना बोर्ड देखें", desc: "ताजा नोटिस एवं घोषणाएं", icon: <Megaphone size={18} />, path: "/meetings" },
     { title: "शिकायत दर्ज करें", desc: "अपनी समस्या सीधे भेजें", icon: "💬", path: "/complaints" }
   ];
 
@@ -58,7 +59,7 @@ export default function Hero() {
                   {badge.icon}
                 </div>
                 <div className="text-left">
-                  <h4 className="font-black text-xs md:text-sm text-panchayat-dark group-hover:text-amber-600 transition tracking-tight">
+                  <h4 className="font-black text-xs md:text-sm text-[#012b07] group-hover:text-amber-600 transition tracking-tight">
                     {badge.title}
                   </h4>
                   <p className="text-[10px] md:text-[11px] text-gray-400 font-bold mt-0.5">
@@ -72,10 +73,10 @@ export default function Hero() {
 
         {/* Right Side: Pradhan Portrait Luxury Card */}
         <div className="lg:col-span-5 flex justify-center lg:justify-end w-full mt-8 lg:mt-0">
-          <div className="bg-white text-gray-900 p-6 sm:p-8 rounded-3xl shadow-2xl border border-gray-150 flex flex-col items-center text-center relative w-full max-w-md transition-all duration-300 hover:shadow-emerald-950/20 hover:border-emerald-100">
+          <div className="bg-white text-gray-900 p-6 sm:p-8 rounded-3xl shadow-2xl border border-gray-150 flex flex-col items-center text-center relative w-full max-w-md transition-all duration-300 hover:shadow-[#011503]/20 hover:border-emerald-100">
             
             {/* Profile Image Container */}
-            <div className="w-48 h-48 sm:w-56 sm:h-56 lg:w-64 lg:h-64 rounded-full border-[6px] border-emerald-800 overflow-hidden bg-slate-50 shadow-xl mb-5 transform hover:scale-102 transition duration-300">
+            <div className="w-48 h-48 sm:w-56 sm:h-56 lg:w-64 lg:h-64 rounded-full border-[6px] border-[#012b07] overflow-hidden bg-slate-50 shadow-xl mb-5 transform hover:scale-102 transition duration-300">
               <img 
                 src={dp}
                 alt="प्रधान पोर्ट्रेट" 
@@ -84,7 +85,7 @@ export default function Hero() {
             </div>
 
             {/* Header Badge */}
-            <span className="text-[10px] sm:text-xs font-black uppercase tracking-widest text-emerald-800 bg-emerald-50 border border-emerald-100/70 px-4 py-1.5 rounded-full shadow-2xs mb-1">
+            <span className="text-[10px] sm:text-xs font-black uppercase tracking-widest text-[#012b07] bg-emerald-50 border border-emerald-100/70 px-4 py-1.5 rounded-full shadow-2xs mb-1">
               प्रधान संदेश
             </span>
 
@@ -100,11 +101,16 @@ export default function Hero() {
             <div className="w-16 h-0.5 bg-amber-500 rounded-full my-3 shadow-2xs" />
 
             <h4 className="text-sm sm:text-base font-black text-slate-900 tracking-tight">
-              —  प्रधान
+              अशवनी शर्मा
             </h4>
-            <p className="text-[10px] sm:text-xs font-bold text-gray-400 tracking-wide mt-0.5">
-              ग्राम पंचायत मुख्य कार्यालय, किसेड़ा मझेवटी
-            </p>
+            <div className="flex flex-col items-center mt-0.5 space-y-1 text-center">
+              <p className="text-[10px] sm:text-xs font-bold text-gray-500 tracking-wide">
+                प्रधान / सरपंच
+              </p>
+              <p className="text-[10px] sm:text-[11px] font-bold text-gray-500 tracking-wide flex items-center gap-1">
+                <Phone size={12} className="text-[#012b07]" /> 7807472516
+              </p>
+            </div>
           </div>
         </div>
 

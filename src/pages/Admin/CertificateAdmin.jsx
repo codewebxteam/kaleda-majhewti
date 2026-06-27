@@ -1,3 +1,4 @@
+import { Search } from 'lucide-react';
 import React, { useState } from 'react';
 
 export default function CertificateAdmin() {
@@ -14,11 +15,11 @@ export default function CertificateAdmin() {
   return (
     <div className="space-y-6 animate-fadeIn w-full">
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4">
-        <h2 className="text-xl font-black text-panchayat-dark tracking-tight">📜 प्रमाण पत्र मास्टर डेटाबेस</h2>
+        <h2 className="text-xl font-black text-[#012b07] tracking-tight">📜 प्रमाण पत्र मास्टर डेटाबेस</h2>
         <input 
           type="text" 
-          placeholder="🔍 ID या नाम से खोजें..." 
-          className="text-xs font-semibold px-4 py-2 border border-gray-200 bg-white rounded-lg focus:outline-hidden focus:border-emerald-700 shadow-sm w-full sm:w-64"
+          placeholder=<><Search size={18} className="inline-block mr-1" /> ID या नाम से खोजें...</> 
+          className="text-xs font-semibold px-4 py-2 border border-gray-200 bg-white rounded-lg focus:outline-hidden focus:border-[#012b07] shadow-sm w-full sm:w-64"
           onChange={(e) => setSearch(e.target.value)}
         />
       </div>
@@ -37,12 +38,12 @@ export default function CertificateAdmin() {
           <tbody className="text-xs font-semibold text-gray-700 divide-y divide-gray-50">
             {filteredData.map((cert) => (
               <tr key={cert.id} className="hover:bg-slate-50/70 transition">
-                <td className="p-4 font-black text-panchayat-dark">{cert.id}</td>
+                <td className="p-4 font-black text-[#012b07]">{cert.id}</td>
                 <td className="p-4">{cert.name}</td>
                 <td className="p-4"><span className="bg-slate-100 text-slate-700 px-2 py-1 rounded-md text-[10px] font-bold">{cert.type}</span></td>
                 <td className="p-4 text-gray-400">{cert.issueDate}</td>
                 <td className="p-4">
-                  <span className={`px-2.5 py-1 rounded-md text-[10px] font-black ${cert.status === 'Approved' ? 'bg-emerald-100 text-emerald-800' : 'bg-red-100 text-red-800'}`}>
+                  <span className={`px-2.5 py-1 rounded-md text-[10px] font-black ${cert.status === 'Approved' ? 'bg-emerald-100 text-[#012b07]' : 'bg-red-100 text-red-800'}`}>
                     {cert.status === 'Approved' ? '✓ स्वीकृत' : '✕ रद्द'}
                   </span>
                 </td>

@@ -14,7 +14,7 @@ export default function ComplaintAdmin() {
 
   return (
     <div className="space-y-6 animate-fadeIn w-full">
-      <h2 className="text-xl font-black text-panchayat-dark tracking-tight mb-4">⚖️ शिकायत निवारण (Complaint Management)</h2>
+      <h2 className="text-xl font-black text-[#012b07] tracking-tight mb-4">⚖️ शिकायत निवारण (Complaint Management)</h2>
       
       <div className="bg-white rounded-2xl shadow-xl border border-gray-150 overflow-hidden">
         <div className="p-5 border-b border-gray-100 flex justify-between items-center bg-slate-50/50">
@@ -36,7 +36,7 @@ export default function ComplaintAdmin() {
               {complaints.map((cmp) => (
                 <tr key={cmp.id} className="hover:bg-slate-50/70 transition">
                   <td className="p-4">
-                    <span className="font-black text-panchayat-dark block">{cmp.id}</span>
+                    <span className="font-black text-[#012b07] block">{cmp.id}</span>
                     <span className="text-[10px] text-gray-400">{cmp.date}</span>
                   </td>
                   <td className="p-4">
@@ -52,7 +52,7 @@ export default function ComplaintAdmin() {
                       value={cmp.status}
                       onChange={(e) => handleStatusChange(cmp.id, e.target.value)}
                       className={`text-[10px] font-black px-3 py-1.5 rounded-lg border-2 cursor-pointer outline-hidden transition ${
-                        cmp.status === 'Resolved' ? 'bg-emerald-50 text-emerald-800 border-emerald-200' :
+                        cmp.status === 'Resolved' ? 'bg-emerald-50 text-[#012b07] border-emerald-200' :
                         cmp.status === 'Under Process' ? 'bg-amber-50 text-amber-800 border-amber-200' :
                         'bg-red-50 text-red-800 border-red-200'
                       }`}

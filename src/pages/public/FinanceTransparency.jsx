@@ -1,3 +1,4 @@
+import { IndianRupee } from 'lucide-react';
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 
@@ -13,24 +14,24 @@ export default function FinanceTransparency() {
   return (
     <section className="px-4 md:px-12 py-8 w-full max-w-6xl mx-auto animate-fadeIn select-none">
       <div className="mb-5">
-        <button onClick={() => navigate('/')} className="text-xs font-bold text-emerald-800 bg-emerald-50/80 px-4 py-2 rounded-lg cursor-pointer">← मुख्य पृष्ठ</button>
+        <button onClick={() => navigate('/')} className="text-xs font-bold text-[#012b07] bg-emerald-50/80 px-4 py-2 rounded-lg cursor-pointer">← मुख्य पृष्ठ</button>
       </div>
 
       <div className="bg-white rounded-2xl shadow-xl border border-gray-150 p-6">
         <div className="border-b border-gray-100 pb-3 mb-6">
-          <h2 className="text-xl font-black text-panchayat-dark tracking-tight">🪙 वित्तीय पारदर्शिता एवं ऑडिट लेखा</h2>
+          <h2 className="text-xl font-black text-[#012b07] tracking-tight"><IndianRupee size={18} className="inline-block mr-1" /> वित्तीय पारदर्शिता एवं ऑडिट लेखा</h2>
           <p className="text-xs text-gray-400 font-semibold mt-0.5">पंचायत के बैंक खातों और सरकारी अनुदान व्यय का लाइव पारदर्शी लेखा-जोखा।</p>
         </div>
 
         {/* Summary Metric Strip */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
           <div className="bg-emerald-50 border border-emerald-100 p-4 rounded-xl">
-            <p className="text-[10px] text-emerald-800 font-extrabold uppercase">कुल प्राप्त अनुदान (2025-26)</p>
-            <h3 className="text-lg font-black text-emerald-950 mt-1">₹ 1,25,48,000</h3>
+            <p className="text-[10px] text-[#012b07] font-extrabold uppercase">कुल प्राप्त अनुदान (2025-26)</p>
+            <h3 className="text-lg font-black text-[#011503] mt-1"><IndianRupee size={18} className="inline-block mr-1" /> 1,25,48,000</h3>
           </div>
           <div className="bg-red-50 border border-red-100 p-4 rounded-xl">
             <p className="text-[10px] text-red-800 font-extrabold uppercase">कुल स्वीकृत व्यय (अब तक)</p>
-            <h3 className="text-lg font-black text-red-950 mt-1">₹ 42,18,500</h3>
+            <h3 className="text-lg font-black text-red-950 mt-1"><IndianRupee size={18} className="inline-block mr-1" /> 42,18,500</h3>
           </div>
           <div className="bg-amber-50 border border-amber-100 p-4 rounded-xl">
             <p className="text-[10px] text-amber-800 font-extrabold uppercase">अंतिम ऑडिट स्थिति</p>
@@ -58,7 +59,7 @@ export default function FinanceTransparency() {
                     <span className="text-[10px] text-gray-400 font-medium">{log.desc}</span>
                   </td>
                   <td className="p-3 text-gray-500">डिजिटल ट्रेजरी / वेंडर कॉर्प</td>
-                  <td className={`p-3 text-right font-black ${log.type === 'credit' ? 'text-emerald-700' : 'text-red-600'}`}>{log.amount}</td>
+                  <td className={`p-3 text-right font-black ${log.type === 'credit' ? 'text-[#012b07]' : 'text-red-600'}`}>{log.amount}</td>
                 </tr>
               ))}
             </tbody>

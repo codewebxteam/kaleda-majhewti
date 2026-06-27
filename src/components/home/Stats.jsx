@@ -1,13 +1,14 @@
+import { Home, FileText, CheckCircle, Users, IndianRupee, Map } from 'lucide-react';
 import React from 'react';
 
 export default function Stats() {
   const statsData = [
-    { label: "कुल जनसंख्या", val: "2,856", sub: "पंजीकृत नागरिक", icon: "👥", color: "text-blue-600 bg-blue-50/80" },
-    { label: "कुल परिवार", val: "598", sub: "घर / परिवार", icon: "🏠", color: "text-emerald-600 bg-emerald-50/80" },
-    { label: "कुल क्षेत्रफल", val: "12.45", sub: "वर्ग कि.मी. दायरा", icon: "🗺️", color: "text-purple-600 bg-purple-50/80" },
-    { label: "कुल आवेदन", val: "1,245", sub: "इस महीने प्राप्त", icon: "📄", color: "text-orange-600 bg-orange-50/80" },
-    { label: "पूर्ण विकास कार्य", val: "32", sub: "सफलतापूर्वक पूर्ण", icon: "✅", color: "text-teal-600 bg-teal-50/80" },
-    { label: "कुल बजट (2025-26)", val: "₹ 1,25,48,000", sub: "राजस्व बजट आवंटन", icon: "🪙", color: "text-amber-600 bg-amber-50/80" },
+    { label: "कुल जनसंख्या", val: "2,856", sub: "पंजीकृत नागरिक", icon: <Users size={18} />, color: "text-blue-600 bg-blue-50/80" },
+    { label: "कुल परिवार", val: "598", sub: "घर / परिवार", icon: <Home size={18} />, color: "text-[#02420b] bg-emerald-50/80" },
+    { label: "कुल क्षेत्रफल", val: "12.45", sub: "वर्ग कि.मी. दायरा", icon: <Map size={18} />, color: "text-purple-600 bg-purple-50/80" },
+    { label: "कुल आवेदन", val: "1,245", sub: "इस महीने प्राप्त", icon: <FileText size={18} />, color: "text-orange-600 bg-orange-50/80" },
+    { label: "पूर्ण विकास कार्य", val: "32", sub: "सफलतापूर्वक पूर्ण", icon: <CheckCircle size={18} />, color: "text-teal-600 bg-teal-50/80" },
+    { label: "कुल बजट (2025-26)", val: <><IndianRupee size={18} className="inline-block mr-1" /> 1,25,48,000</>, sub: "राजस्व बजट आवंटन", icon: <IndianRupee size={18} />, color: "text-amber-600 bg-amber-50/80" },
   ];
 
   return (

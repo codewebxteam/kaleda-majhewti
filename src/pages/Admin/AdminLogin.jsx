@@ -1,3 +1,4 @@
+import { XCircle, ShieldCheck } from 'lucide-react';
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
@@ -18,7 +19,7 @@ export default function AdminLogin() {
       console.log("Admin Authenticated Successfully");
       navigate('/admin'); // सीधे एडमिन डैशबोर्ड पर भेजें
     } else {
-      setError('❌ गलत यूजरनेम या पासवर्ड। कृपया पुनः प्रयास करें।');
+      setError(<><XCircle size={18} className="inline-block mr-1" /> गलत यूजरनेम या पासवर्ड। कृपया पुनः प्रयास करें।</>);
     }
   };
 
@@ -32,10 +33,8 @@ export default function AdminLogin() {
         
         <div className="p-8">
           <div className="text-center mb-6">
-            <div className="w-14 h-14 mx-auto bg-red-50 border border-red-100 text-red-700 rounded-2xl flex items-center justify-center text-2xl shadow-sm mb-3">
-              🛡️
-            </div>
-            <h2 className="text-lg font-black text-panchayat-dark tracking-tight">प्राधिकृत पहुँच (Admin Only)</h2>
+            <div className="w-14 h-14 mx-auto bg-red-50 border border-red-100 text-red-700 rounded-2xl flex items-center justify-center text-2xl shadow-sm mb-3"><ShieldCheck size={18} /></div>
+            <h2 className="text-lg font-black text-[#012b07] tracking-tight">प्राधिकृत पहुँच (Admin Only)</h2>
             <p className="text-[10px] font-bold text-gray-400 mt-1 uppercase tracking-widest">नियंत्रण कक्ष लॉगिन</p>
           </div>
 

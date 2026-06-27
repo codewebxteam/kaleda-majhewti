@@ -1,3 +1,4 @@
+import { TrendingUp, IndianRupee } from 'lucide-react';
 import React from 'react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, PieChart, Pie, Cell, Legend } from 'recharts';
 
@@ -22,7 +23,7 @@ export default function AdminAnalytics() {
   return (
     <div className="space-y-6 animate-fadeIn w-full">
       <div className="flex justify-between items-center mb-4">
-        <h2 className="text-xl font-black text-panchayat-dark tracking-tight">📈 डेटा एनालिटिक्स एवं वित्तीय चार्ट्स</h2>
+        <h2 className="text-xl font-black text-[#012b07] tracking-tight"><TrendingUp size={18} className="inline-block mr-1" /> डेटा एनालिटिक्स एवं वित्तीय चार्ट्स</h2>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">

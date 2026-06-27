@@ -1,3 +1,4 @@
+import { Home, ClipboardList, Megaphone } from 'lucide-react';
 import React from 'react';
 
 export default function NoticeBoard() {
@@ -11,8 +12,8 @@ export default function NoticeBoard() {
 
   // महत्वपूर्ण डाउनलोड फॉर्म्स का एरे
   const downloadForms = [
-    { title: "📝 परिवार रजिस्टर संशोधन प्रपत्र", fileName: "Parivara_Register_Form.pdf" },
-    { title: "🏠 नवीन नल/बिजली कनेक्शन अनापत्ति (NOC)", fileName: "NOC_Water_Electricity_Form.pdf" },
+    { title: <><ClipboardList size={18} className="inline-block mr-1" /> परिवार रजिस्टर संशोधन प्रपत्र</>, fileName: "Parivara_Register_Form.pdf" },
+    { title: <><Home size={18} className="inline-block mr-1" /> नवीन नल/बिजली कनेक्शन अनापत्ति (NOC)</>, fileName: "NOC_Water_Electricity_Form.pdf" },
     { title: "🌾 कृषि सब्सिडी एवं उर्वरक सहायता फॉर्म", fileName: "Krishi_Subsidy_Form.pdf" },
     { title: "🤝 व्यापार/दुकान पंजीकरण एनओसी फॉर्म", fileName: "Business_NOC_Registration_Form.pdf" }
   ];
@@ -40,10 +41,9 @@ export default function NoticeBoard() {
         {/* 1. Left Two Columns: लाइव सूचना और आदेश बोर्ड */}
         <div className="bg-white p-6 rounded-2xl shadow-xs border border-gray-150/80 lg:col-span-2">
           <div className="flex justify-between items-center mb-5 border-b border-gray-100 pb-3">
-            <h3 className="text-xs font-black text-panchayat-dark tracking-wider uppercase flex items-center gap-2">
-              📢 प्रशासनिक सूचना एवं आदेश बोर्ड
+            <h3 className="text-xs font-black text-[#012b07] tracking-wider uppercase flex items-center gap-2"><Megaphone size={18} className="inline-block mr-1" /> प्रशासनिक सूचना एवं आदेश बोर्ड
             </h3>
-            <span className="bg-emerald-100 text-emerald-900 text-[10px] font-extrabold px-2.5 py-0.5 rounded-sm">
+            <span className="bg-emerald-100 text-[#011503] text-[10px] font-extrabold px-2.5 py-0.5 rounded-sm">
               LIVE UPDATES
             </span>
           </div>
